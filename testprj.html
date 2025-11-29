@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ultimate Frontend Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styleprj.css">
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="hero">
+      <h1> HTML , CSS & JS Quiz</h1>
+      <p>Test your FrontEnd Skills by taking the test</p>
+    </div>
+
+    <div id="startBox">
+      <h2>All the best</h2>
+      <p class="lead">Sharpen your skills with this test</p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="num animated" data-target="15">0</div>
+          <p>Questions</p>
+        </div>
+        <div class="stat">
+          <div class="num animated" data-target="5">0</div>
+          <p>Minutes</p>
+        </div>
+        <div class="stat">
+          <div class="num animated" data-target="60">0</div>
+          <p>Pass %</p>
+        </div>
+      </div>
+
+      <button id="startBtn" onclick="startQuiz()">Start Test</button>
+    </div>
+
+    <div id="quizBox">
+      <div id="navPanel" class="nav-panel"></div>
+      <p id="timer"></p>
+      <h3 id="questionText"></h3>
+      <div id="optionsBox"></div>
+      <button id="nextBtn" onclick="nextQuestion()" disabled>Next</button>
+    </div>
+
+    <div id="resultBox">
+      <h2>Your Result</h2>
+      <h3 id="finalScore"></h3>
+      <p id="statusText"></p>
+
+      <h3>Review:</h3>
+      <div id="reviewBox"></div>
+
+      <button onclick="location.reload()">Restart</button>
+    </div>
+
+  </div>
+
+  <script src="jsprj.js"></script>
+</body>
+</html>
